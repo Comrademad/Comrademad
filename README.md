@@ -10,8 +10,7 @@ I turn ideas into shipped products: clean interfaces, solid data models, and AI 
 
 ## Selected work
 
-**Legal Forum** — the website for a Pakistani law firm, covering criminal, family, corporate, civil, property, and labor law with a free consultation enquiry flow. Built with Next.js 15, React, TypeScript, and Tailwind CSS.
-[Live site](https://legal-forum-website-complete.vercel.app)
+**Legal Forum** — a responsive website for a Pakistani law firm, with 11 practice-area pages, a 14-member team directory, profile dialogs and CV/document links, consultation/contact flows, and SEO metadata. Built with Next.js 15, React, TypeScript, Tailwind CSS, and Framer Motion. [Live site](https://legalforum.com.pk)
 
 **Mac Store** — an e-commerce storefront built with Next.js, Tailwind CSS, and Supabase.
 
